@@ -227,9 +227,9 @@ If you plan to distribute the application publicly, add an appropriate open-sour
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Bijay Chhettri**
 
-GitHub: [@YOUR_USERNAME](https://github.com/bijayjr)
+GitHub: [@Bijayjr](https://github.com/bijayjr)
 
 ---
 
