@@ -21,7 +21,7 @@ kotlin = "2.2.0"
 spotless = "7.2.1"
 zxing-android-embedded = "4.3.0"
 zxing-core = "3.5.3"
-firebaseFirestore = "26.0.2"
+firebaseFirestore = "26.6.0"
 firebaseDatabase = "22.0.1"
 
 [libraries]
